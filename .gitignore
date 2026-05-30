@@ -1,0 +1,15 @@
+# 환경 변수 / 시크릿
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 생성 산출물
+*.html
